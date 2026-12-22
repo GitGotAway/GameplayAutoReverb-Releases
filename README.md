@@ -4,7 +4,7 @@
 
 [![Visit GameplayAutoReverb.com](assets/website-button.svg)](https://gameplayautoreverb.com/) [![Download](assets/download-button.svg)](https://github.com/GitGotAway/GameplayAutoReverb-Releases/releases/latest/download/GameplayAutoReverbSetup.exe)
 
-[![Latest release](https://img.shields.io/badge/Latest-beta_0.5.0-24292f?style=flat)](https://github.com/GitGotAway/GameplayAutoReverb-Releases/releases/latest)
+[![Latest release](https://img.shields.io/badge/Latest-beta_0.5.2-24292f?style=flat)](https://github.com/GitGotAway/GameplayAutoReverb-Releases/releases/latest)
 ![Local processing](https://img.shields.io/badge/Processing-100%25_local-24292f?style=flat)
 [![Download for free](https://img.shields.io/badge/-Download_for_free-24292f?style=flat)](https://github.com/GitGotAway/GameplayAutoReverb-Releases/releases/latest/download/GameplayAutoReverbSetup.exe)
 ![For Streaming & Gaming Content](https://img.shields.io/badge/-For_Streaming_%26_Gaming_Content-24292f?style=flat)
@@ -13,7 +13,13 @@
 
 <img src="assets/gameplay-autoreverb-overlay-2026-10-26.png" alt="Gameplay AutoReverb floating overlay with reverb controls and live environment percentages" width="450">
 
-<img src="assets/gameplay-autoreverb-app-2026-11-01.png" alt="Gameplay AutoReverb Pro interface with reverb controls and AI model selection" width="774">
+<img src="assets/gameplay-autoreverb-supporter.png" alt="Gameplay AutoReverb Supporter Edition interface with reverb controls and AI model selection" width="774">
+
+<details>
+<summary>Standard edition preview</summary>
+<br>
+<img src="assets/gameplay-autoreverb-standard.png" alt="Gameplay AutoReverb Standard interface with Reverb Mix control, PyTorch runtime status, and compact layout" width="774">
+</details>
 
 ## How to install
 
@@ -33,9 +39,9 @@
 Gameplay AutoReverb detects the in-game environment and automatically matches your microphone reverb to the scene.
 
 - **Automatic scene matching** — Adapts reverb as you move between caves, cathedrals, forests, dungeons, and spaceship interiors.
-- **Built for OBS** — Processes your microphone through the included VST3 effect, ready for streams and recordings.
+- **Built for OBS** — Adds a filter to your mic in OBS. Works in streams and recordings.
 - **Control when you need it** — Toggle reverb, preview the effect, set a hotkey, and adjust the mix from one panel.
-- **100% local** — Scene detection and audio control run on your PC. No gameplay or microphone audio is uploaded.
+- **100% local** — Scene detection and audio control run on your PC. No gameplay footage or voice audio is uploaded.
 
 ## Reverb recorded in real places
 
@@ -59,6 +65,29 @@ The reverb comes from impulse responses measured on location — real caves, cat
 </div>
 
 <sub>Photos: Wikimedia Commons, cropped — <a href="https://commons.wikimedia.org/wiki/File:Hamilton_Mausoleum_-_geograph.org.uk_-_3130601.jpg">Louise Harris</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Abbey_Church_of_St_Alban,_The_Lady_Chapel_St_Albans_1103163_20230926_0120.jpg">Tilman2007</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Maeshowe,_Neolithic_Orkney._(The_Inside)_-_geograph.org.uk_-_889167.jpg">Malcolm Morris</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Innocent_Railway_tunnel_(20477254869).jpg">Ben Heathwood</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Robin_Hood_Cave,_Creswell_Crags_(12).jpg">Enchufla Con Clave</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Koli_National_Park,_Finland_(52177412306).jpg">Ninara</a> (CC BY 2.0). Impulse responses: <a href="https://www.openairlib.net">www.openairlib.net</a>, CC BY 4.0, changes were made.</sub>
+
+## Standard & Supporter Edition
+
+### Gameplay AutoReverb (Free)
+
+- Automatic scene-based voice reverb
+- More immersion for streams and videos
+- Reverb Mix control
+- Live Reverb Mix visualization
+- Smooth transitions between environments
+- Local scene detection and audio processing
+
+### Supporter Edition — from US\$7.99
+
+One-time payment, incl. applicable taxes (optional support tiers: US\$7.99 · US\$14.99 · US\$24.99 — same features, choose what feels right).
+
+- Everything in Gameplay AutoReverb
+- Supporter badge in the app
+- Choose from additional local AI models
+- Advanced controls for detection rate and transitions
+- Directly support ongoing development
+
+[Get Supporter Edition on GameplayAutoReverb.com](https://gameplayautoreverb.com/#supporter)
 
 [![Visit GameplayAutoReverb.com](assets/website-button.svg)](https://gameplayautoreverb.com/)
 
